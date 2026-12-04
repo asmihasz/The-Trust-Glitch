@@ -1,0 +1,9 @@
+renpy.dissolve renpy.dissolve
+renpy.dissolve renpy.geometry
+renpy.ftl
+renpy.geometry renpy.movie_yuv
+renpy.geometry renpy.solid
+renpy.geometry renpy.texture
+renpy.movie_yuv
+renpy.solid
+renpy.texture
